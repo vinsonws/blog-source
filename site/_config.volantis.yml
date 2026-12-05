@@ -20,8 +20,8 @@ cover:
     home: true
     archive: true
     others: true
-  title: 水岸边的生命
-  subtitle: 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
+  title: 童话般的全景
+  subtitle: 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)
   features:
 ############################### Sidebar ############################### > start
 sidebar:
@@ -412,7 +412,7 @@ plugins:
     enable: true
     position: fixed       # cover: sticky on the cover.   fixed: Fixed as background for the site.     # fade duration (ms) (Not more than 1500)
     images:               # For personal use only. At your own risk if used for commercial purposes !!!
-    - https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4
+    - https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4
   wordcount:
     enable: true
   busuanzi:
