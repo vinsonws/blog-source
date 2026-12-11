@@ -20,8 +20,8 @@ cover:
     home: true
     archive: true
     others: true
-  title: 荒野的呼吸
-  subtitle: 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
+  title: 礼赞大自然的巨人
+  subtitle: 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)
   features:
 ############################### Sidebar ############################### > start
 sidebar:
@@ -412,7 +412,7 @@ plugins:
     enable: true
     position: fixed       # cover: sticky on the cover.   fixed: Fixed as background for the site.     # fade duration (ms) (Not more than 1500)
     images:               # For personal use only. At your own risk if used for commercial purposes !!!
-    - https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4
+    - https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4
   wordcount:
     enable: true
   busuanzi:
