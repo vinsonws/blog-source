@@ -20,8 +20,8 @@ cover:
     home: true
     archive: true
     others: true
-  title: 黑白相映的冬天
-  subtitle: 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
+  title: 温暖极夜
+  subtitle: 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)
   features:
 ############################### Sidebar ############################### > start
 sidebar:
@@ -412,7 +412,7 @@ plugins:
     enable: true
     position: fixed       # cover: sticky on the cover.   fixed: Fixed as background for the site.     # fade duration (ms) (Not more than 1500)
     images:               # For personal use only. At your own risk if used for commercial purposes !!!
-    - https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4
+    - https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4
   wordcount:
     enable: true
   busuanzi:
